@@ -1,0 +1,75 @@
+footer.footer 
+	.inner 
+		.footer-top 
+			a(href="/").footer-top__logo
+				+sprite('logo') 
+				
+			a(href="/").footer-top__tprf
+				+sprite('logo-tprf') 
+				span Член Торгово- <br>промышленной палаты&nbsp;РФ
+		.footer-middle 
+			.footer-middle__column
+				.footer-middle__title Навигация
+				ul.footer-middle__menu
+					li 
+						a(href="/") Услуги
+					li 
+						a(href="/") Оборудование
+					li 
+						a(href="/") Кейсы и проекты
+					li 
+						a(href="/") О компании
+					li 
+						a(href="/") Блог
+					li 
+						a(href="/") Контакты
+			.footer-middle__column
+				.footer-middle__title Услуги
+				ul.footer-middle__menu
+					li 
+						a(href="/") Лазерная резка алюминия
+					li 
+						a(href="/") гибка металла
+					li 
+						a(href="/") Порошковая покраска
+					li 
+						a(href="/") Координатно-пробивные работы
+			.footer-middle__column._contacts
+				.footer-middle__title Контакты
+				.footer-contact 
+					+sprite('clock')
+					| Пн-Пт: 8:00 - 17:30
+				.footer-contact 
+					+sprite('phone')
+					a(href="tel:+74955044077") +7 (495) 504-40-77
+					a(href="tel:88006004077") 8 (800) 600-40-77
+				.footer-contact 
+					+sprite('mail')
+					a(href="mailto:zakaz@steelmaster.ru") zakaz@steelmaster.ru 
+				.footer-contact 
+					+sprite('marker')
+					| Золотая ул., 11, Москва
+			.footer-middle__column._actions
+				.footer-middle__btns
+					button.btn(type="button") зАКАЗАТЬ ЗВОНОК
+					button.btn(type="button") Подписаться на рассылку
+				.footer-socials 
+					.footer-socials__title Наши мессенджеры:
+					.footer-socials__row
+						a(href="https://wa.me/79778650552") 
+							+sprite('whatsapp')
+						a(href="https://t.me/SteelmasterPro") 
+							+sprite('tg')
+				.footer-socials 
+					.footer-socials__title Наши мессенджеры:
+					.footer-socials__row
+						a(href="https://dzen.ru/id/6759911f4894df28f02add52") 
+							+sprite('dzen')
+						a(href="https://rutube.ru/channel/49983939/") 
+							+sprite('rutube')
+	.footer-bottom
+		.inner 
+			p <b>Все права защищены. © 2018 -2026 Steelmaster.</b> Материалы, размещенные на сайте, носят информационный характер и не являются публичной офертой. 
+			.footer-bottom__links 
+				<a href="/privacy/" target="_blank"  class="underline-animate">Информация о конфиденциальности</a>
+				<a href="/personal_data.php" class="underline-animate" target="_blank">Политика обработки персональных данных</a>

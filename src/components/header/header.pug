@@ -1,0 +1,76 @@
+header.header
+	.inner 
+		.header__row 
+			a.header__logo(href="/")
+				+sprite('logo') 
+			ul.header__menu 
+				li 
+					a(href="/") О компании
+				li 
+					a(href="/") Услуги
+				li 
+					a(href="/") Оборудование
+				li 
+					a(href="/") Контакты
+			.header__right 
+				.header__social
+					a(href="https://wa.me/79778650552") 
+						+sprite('whatsapp')
+					a(href="https://t.me/SteelmasterPro") 
+						+sprite('tg')
+				a(href="tel:+74955044077").header__phone
+					| +7 (495) 504-40-77
+				button.btn.header__feedback(type="button") Оставить заявку
+			button(type="button").header__burger
+				span
+				span
+				span
+.mobmenu 
+	.mobmenu__overlay 
+	.mobmenu__content 
+		button.mobmenu__close(type="button")
+			+sprite('close')
+		.mobmenu__scroll( data-lenis-prevent)
+			.mobmenu__item 
+				ul.mobmenu__item-list 
+					li 
+						a(href="/") главная 
+					li 
+						a(href="/")  услуги
+					li 
+						a(href="/") оборудование
+					li 
+						a(href="/")  кейсы и проекты
+					li 
+						a(href="/")  о компании
+					li 
+						a(href="/")  блог
+					li 
+						a(href="/")  контакты
+			.mobmenu__item 
+				.mobmenu__item-title Услуги
+				ul.mobmenu__item-list 
+					li 
+						a(href="/") Лазерная резка 
+					li 
+						a(href="/")  Гибка металла
+					li 
+						a(href="/") Пробивные работы
+					li 
+						a(href="/")  Сварочные работы
+					li 
+						a(href="/")  Порошковая покраска
+
+			
+			.mobmenu__item 
+				.mobmenu__item-title Контакты
+				a.mobmenu__link(href="tel:+74955044077") +7 (495) 504-40-77
+					+sprite('phone')
+				a.mobmenu__link(href="mailto:zakaz@steelmaster.ru ") zakaz@steelmaster.ru 
+					+sprite('mail')
+				.mobmenu__socials
+					a(href="https://wa.me/79778650552") 
+						+sprite('whatsapp')
+					a(href="https://t.me/SteelmasterPro") 
+						+sprite('tg')
+				button.btn(type="button") Оставить заявку

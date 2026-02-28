@@ -1,0 +1,607 @@
+extends ../../layout/layout
+block title
+	title lift
+block content
+	.top 
+		.top__bg 
+			img(src="img/top.webp", alt="")
+		.inner.top__content 
+				.pre-title Steelmaster
+				h1.h1 ПРОИЗВОДСТВО И МОНТАЖ ЛИФТОВЫХ ОБРАМЛЕНИЙ ПОД «КЛЮЧ»
+
+	.blocks
+		.block(data-bg="white")
+			.inner(data-aos="fade-up") 
+				.pre-title О компании
+				h2 Steelmaster — производитель архитектурных решений из плоского металла для требовательных проектов 
+				.text-toggle
+					p Мы проектируем, изготавливаем и монтируем лифтовые обрамления (порталы), стеновые и потолочные панели, системы навигации, почтовые ящики и другие элементы — точно по дизайну, с безупречной детализацией и сроками.
+					hr
+					p Мы проектируем, изготавливаем и монтируем лифтовые обрамления (порталы), стеновые и потолочные панели, системы навигации, почтовые ящики и другие элементы — точно по дизайну, с безупречной детализацией и сроками.
+					p Мы проектируем, изготавливаем и монтируем лифтовые обрамления (порталы), стеновые и потолочные панели, системы навигации, почтовые ящики и другие элементы — точно по дизайну, с безупречной детализацией и сроками.
+					p Мы проектируем, изготавливаем и монтируем лифтовые обрамления (порталы), стеновые и потолочные панели, системы навигации, почтовые ящики и другие элементы — точно по дизайну, с безупречной детализацией и сроками.
+		.block.info-1(data-bg="grey")
+			.inner(data-aos="fade-up")  
+				.info-1__grid 
+					div
+						.info-1__items
+							.info-1__item
+								.info-1__item-img
+									img(src="img/info-1-1.webp", alt="")
+								p Премиальные материалы
+							.info-1__item
+								.info-1__item-img
+									img(src="img/info-1-2.webp", alt="")
+								p Проектирование
+							.info-1__item
+								.info-1__item-img
+									img(src="img/info-1-3.webp", alt="")
+								p Производство
+							.info-1__item
+								.info-1__item-img
+									img(src="img/info-1-4.webp", alt="")
+								p Контроль качества
+					.info-1__contents 
+						.text 
+							h2 Создаём надёжные архитектурные решения высшего класса
+							p для жилых комплексов, бизнес-центров, отелей и общественных пространств
+						.info-1__metrics
+							.info-1__metric
+								.info-1__metric-value <big>9700</big>&nbsp;м²
+								p инфраструктура производства
+							.info-1__metric
+								.info-1__metric-value <big>13</big>&nbsp;лет
+								p Инженерной экспертизы
+		.block.catalog(data-bg="white") 
+			.inner(data-aos="fade-up") 
+				.pre-title Продукция
+				.text 
+					h2 Каталог решений
+					p Комплексное оформление fit-out зон — в едином стиле
+					p Помимо лифтовых порталов, мы изготавливаем и монтируем:
+					ul
+						li Стеновые и потолочные панели;
+						li Системы навигации (указатели, таблички, информационные стенды);
+						li Почтовые ящики и ниши;
+						li Декоративные элементы лобби.
+					p Всё выполняется в единой стилистике согласно проекту — для гармоничного и целостного восприятия пространства.
+				.catalog__swiper.swiper 
+					.catalog__list.swiper-wrapper 
+						.catalog__item.swiper-slide(data-popup="#catalog-1")
+							.catalog__item-bg
+								img(src="img/catalog-1.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Лифтовые обрамления
+								.catalog__item-title Лифтовые порталы
+								.catalog__item-more 
+									span Подробнее
+						.catalog__item.swiper-slide(data-popup="#catalog-2")
+							.catalog__item-bg
+								img(src="img/catalog-2.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Указатели и таблички
+								.catalog__item-title Системы навигации
+								.catalog__item-more 
+									span Подробнее
+						.catalog__item.swiper-slide(data-popup="#catalog-3")
+							.catalog__item-bg
+								img(src="img/catalog-3.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Встроенные и накладные
+								.catalog__item-title Почтовые ящики
+								.catalog__item-more 
+									span Подробнее
+						.catalog__item.swiper-slide(data-popup="#catalog-4")
+							.catalog__item-bg
+								img(src="img/catalog-4.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Услуги дизайна
+								.catalog__item-title Дизайн и проектирование
+								.catalog__item-more 
+									span Подробнее
+						.catalog__item.swiper-slide(data-popup="#catalog-5")
+							.catalog__item-bg
+								img(src="img/catalog-5.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Услуги производства
+								.catalog__item-title Производство
+								.catalog__item-more 
+									span Подробнее
+						.catalog__item.swiper-slide(data-popup="#catalog-6")
+							.catalog__item-bg
+								img(src="img/catalog-6.webp", alt="")
+							.catalog__item-content 
+								.catalog__item-pre-title Облицовка
+								.catalog__item-title Стен, колонн, потолков, фасадов
+								.catalog__item-more 
+									span Подробнее
+			.popup#catalog-1 
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Лифтовые обрамления
+							h3 Лифтовые порталы
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+			.popup#catalog-2 
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Указатели и таблички
+							h3 Системы навигации
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+			.popup#catalog-3 
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Встроенные и накладные
+							h3 Почтовые ящики
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+			.popup#catalog-4
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Услуги дизайна
+							h3 Дизайн и проектирование
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+			.popup#catalog-5
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Услуги производства
+							h3 Производство
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+			.popup#catalog-6 
+				.popup__flex 
+					.popup__overlay 
+					.popup__content.popup-catalog( data-lenis-prevent)
+						button(type='button').popup__close
+							+sprite('close')
+						.popup-catalog__swiper 
+							.swiper-wrapper 
+								.swiper-slide 
+									img(src="img/catalog-1.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-2.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-3.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-4.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-5.webp", alt="")
+								.swiper-slide 
+									img(src="img/catalog-6.webp", alt="")
+							.popup-catalog__prev
+								+sprite('arrow-h')
+							.popup-catalog__next
+								+sprite('arrow-h')
+							.popup-catalog__dotted
+						.popup-catalog__content
+							.pre-title Облицовка
+							h3 Стен, колонн, потолков,фасадов
+							.text
+								p Проектируем и изготавливаем лифтовые порталы из нержавеющей стали, алюминия и других металлов. Точные замеры, BIM-моделирование, безупречная подгонка. Работаем с любыми формами проёмов и дизайнерскими решениями.
+							a(href="/").btn рассчитать проект
+
+		.block.steps(data-bg="grey")
+			.inner(data-aos="fade-up")  
+				.pre-title Этапы
+				h2 Как мы работаем
+				.steps__list 
+					.step
+						.step__head
+							.step__number 01
+							.step__icon 
+								+sprite('catalog-1')
+							.step__title Замер на объекте
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					.step
+						.step__head
+							.step__number 02
+							.step__icon 
+								+sprite('catalog-2')
+							.step__title Проектирование и КМД
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					.step
+						.step__head
+							.step__number 03
+							.step__icon 
+								+sprite('catalog-3')
+							.step__title Макет (мокап)
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					.step
+						.step__head
+							.step__number 04
+							.step__icon 
+								+sprite('catalog-4')
+							.step__title Собственное производство
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					.step
+						.step__head
+							.step__number 05
+							.step__icon 
+								+sprite('catalog-5')
+							.step__title Монтаж под ключ
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					.step
+						.step__head
+							.step__number 06
+							.step__icon 
+								+sprite('catalog-6')
+							.step__title Гарантия 5 лет
+						.step__body 
+							.text
+								p Носнова точности.Мы не работаем по усреднённым чертежам. Наш инженер выезжает на объект и проводит детальные замеры каждого лифтового проёма, учитывая все нюансы готовности стен. Это исключает проблемы с подгонкой на месте.
+					
+		.block.form(data-bg="bg")
+			.block__bg
+				img(src="img/form-bg-1.webp", alt="")
+			form.form__content(action="/ajax/test.php" method="post" data-aos="fade-up") 
+				.pre-title Связаться с нами
+				h2 Рассчитать проект
+				.form__inputs
+					label.input
+						span.input__name Имя
+						input.input__input(placeholder="Ваше имя" name="name" type="text")
+					label.input
+						span.input__name Компания
+						input.input__input(placeholder="Название компании" name="company" type="text")
+					label.input
+						span.input__name Телефон
+						input.input__input._mask-phone(placeholder="+7 (___) ___-__-__" name="phone" type="text")
+					label.input
+						span.input__name Email
+						input.input__input(placeholder="email@company.com" name="email" type="email")
+					label.textarea
+						span.textarea__name Комментарий
+						textarea.textarea__input(placeholder="Опишите ваш проект" name="comment")
+				button.form__sbmt(type="submit") Отправить запрос
+		.block.advantages(data-bg="white")
+			.inner(data-aos="fade-up")  
+				.pre-title Почему мы
+				h2 Наши преимущества
+				.advantages__list 
+					.advantages__item
+						+sprite('advantages-1').advantages__item-icon
+						.advantages__item-title Собственное производство
+						p Полный цикл изготовления на современном оборудовании с ЧПУ.
+					.advantages__item
+						+sprite('advantages-2').advantages__item-icon
+						.advantages__item-title Работа под проект
+						p Индивидуальный подход к каждому объекту и дизайнерскому решению.
+					.advantages__item
+						+sprite('advantages-3').advantages__item-icon
+						.advantages__item-title Премиальные материалы
+						p Нержавеющая сталь, алюминий, медь, латунь и их комбинации.
+					.advantages__item
+						+sprite('advantages-4').advantages__item-icon
+						.advantages__item-title Контроль качества
+						p Многоступенчатый контроль на каждом этапе производства.
+					.advantages__item
+						+sprite('advantages-5').advantages__item-icon
+						.advantages__item-title Чёткие сроки
+						p Соблюдение графика поставки и монтажа без задержек.
+					.advantages__item
+						+sprite('advantages-6').advantages__item-icon
+						.advantages__item-title Опыт сложных объектов
+						p Жилые комплексы, отели, аэропорты, бизнес-центры.
+				.advantages__text.text
+					p Почему застройщики, отделочники, монтажники и дизайнеры выбирают Steelmaster?
+					p Потому что мы устраняем главные риски на каждом этапе:
+					ul
+						li Для архитекторов и застройщиков: Полное соответствие дизайн-проекту, любой цвет RAL, любые материалы, реализация сложных профилей и радиусов. Стабильность компании-исполнителя с собственным производством.
+						li  Для проектных организаций и дизайнерских бюро — Технологичный партнёр, способный адекватно воплотить любую авторскую идею в металле (техническая поддержка на этапе проектирования, BIM-моделирование и 3D-визуализация). Прямой путь к довольному заказчику.
+						li Для подрядных организаций — “под ключ” без головной боли: вы передаёте нам задачу — мы делаем всё, от КМД до сдачи.
+						li Для отделочников — чёткие сроки, фиксированная цена и готовность взять на себя монтаж, чтобы вы уложились в смету и сохранили маржу.
+						li Для монтажных бригад — быстрое производство, прозрачная калькуляция и доставка “до двери”.
+		.block.examples(data-bg="grey")
+			.inner(data-aos="fade-up")  
+				.pre-title Проекты
+				h2 Примеры работ
+				.examples__swiper.swiper
+					.examples__list.swiper-wrapper
+						.examples__item.swiper-slide
+							.examples__item-img
+								img(src="img/example-1.webp", alt="")
+							p ЖК Премиум класса — лифтовые порталы
+						.examples__item.swiper-slide 
+							.examples__item-img
+								img(src="img/example-2.webp", alt="")
+							p Бизнес-центр — системы навигации
+						.examples__item.swiper-slide 
+							.examples__item-img
+								img(src="img/example-3.webp", alt="")
+							p Отель — стеновые панели
+						.examples__item.swiper-slide 
+							.examples__item-img
+								img(src="img/example-4.webp", alt="")
+							p Аэропорт — потолочные системы
+						.examples__item.swiper-slide 
+							.examples__item-img
+								img(src="img/example-5.webp", alt="")
+							p Жилой комплекс — вентилируемый фасад
+						.examples__item.swiper-slide 
+							.examples__item-img
+								img(src="img/example-6.webp", alt="")
+							p Ресторан — декоративные элементы
+		.block.reviews(data-bg="white")
+			.inner(data-aos="fade-up")  
+				.pre-title Доверие
+				h2 Отзывы
+				.reviews__grid 
+					.reviews__item 
+						+sprite('quote').reviews__item-quote
+						.reviews__item-text 
+							p «Steelmaster выполнил обрамления для 24 лифтов нашего жилого комплекса. Качество, сроки и коммуникация на высшем уровне.»
+						.reviews__item-name Алексей Громов
+						.reviews__item-position Руководитель проекта, ГК «Основа»
+					.reviews__item 
+						+sprite('quote').reviews__item-quote
+						.reviews__item-text 
+							p «Работаем с командой уже третий год. Каждый раз безупречная детализация и точность, даже на сложных объектах.»
+						.reviews__item-name Мария Козлова
+						.reviews__item-position Главный архитектор, Archpoint
+					.reviews__item 
+						+sprite('quote').reviews__item-quote
+						.reviews__item-text 
+							p «Порталы, навигация, почтовые ящики — всё из одних рук. Это значительно упрощает координацию и контроль качества.»
+						.reviews__item-name Дмитрий Волков
+						.reviews__item-position Технический директор, Pioneer
+		.block.faq(data-bg="grey")
+			.inner(data-aos="fade-up")  
+				.pre-title FAQ
+				h2 Вопросы и ответы
+				.faq__list 
+					.faq-item 
+						.faq-item__head Какие минимальные сроки изготовления?
+						.faq-item__body
+							.text
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+					.faq-item 
+						.faq-item__head Работаете ли вы с дизайнерскими проектами?
+						.faq-item__body
+							.text
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+					.faq-item 
+						.faq-item__head Какова минимальная партия заказа?
+						.faq-item__body
+							.text
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+					.faq-item 
+						.faq-item__head Осуществляете ли вы доставку и монтаж?
+						.faq-item__body
+							.text
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+					.faq-item 
+						.faq-item__head КМожно ли заказать образец?
+						.faq-item__body
+							.text
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+								p Дизайнеры и архитекторы выбирают нас за гибкость и способность воплотить самые сложные задумки. Мы работаем не с ограниченным каталогом, а с безграничными возможностями металла.
+		.block.partners(data-bg="white")
+			.inner(data-aos="fade-up")  
+				.partners__head
+					div
+						.pre-title Партнёры
+						h2 Компании, с которыми мы работаем
+					.partners__navs 
+						button(type="button").partners__prev
+							+sprite('arrow-h')
+						button(type="button").partners__next 
+							+sprite('arrow-h')
+				.partners__slider.swiper
+					.swiper-wrapper 
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+						.swiper-slide 
+							img(src="img/partner.webp", alt="")
+		.block.form(data-bg="bg")
+			.block__bg
+				img(src="img/form-bg-1.webp", alt="")
+			form.form__content(action="/ajax/test.php" method="post" data-aos="fade-up")  
+				.pre-title Связаться с нами
+				h2 Рассчитать проект
+				.form__inputs
+					label.input
+						span.input__name Имя
+						input.input__input(placeholder="Ваше имя" name="name" type="text")
+					label.input
+						span.input__name Компания
+						input.input__input(placeholder="Название компании" name="company" type="text")
+					label.input
+						span.input__name Телефон
+						input.input__input._mask-phone(placeholder="+7 (___) ___-__-__" name="phone" type="text")
+					label.input
+						span.input__name Email
+						input.input__input(placeholder="email@company.com" name="email" type="email")
+					label.textarea
+						span.textarea__name Комментарий
+						textarea.textarea__input(placeholder="Опишите ваш проект" name="comment")
+				button.form__sbmt(type="submit") Отправить запрос
+	.popup#feedback 
+		.popup__flex 
+			.popup__overlay 
+			.popup__content.popup-feedback( data-lenis-prevent)
+				button(type='button').popup__close
+					+sprite('close')
+				h2 Оставить заявку
+				form.popup-feedback__form(action="/ajax/test.php" method="post")
+
+					label.input
+						span.input__name Имя
+						input.input__input(placeholder="Ваше имя" name="name" type="text")
+					label.input
+						span.input__name Компания
+						input.input__input(placeholder="Название компании" name="company" type="text")
+					label.input
+						span.input__name Телефон
+						input.input__input._mask-phone(placeholder="+7 (___) ___-__-__" name="phone" type="text")
+					label.input
+						span.input__name Email
+						input.input__input(placeholder="email@company.com" name="email" type="email")
+					label.textarea
+						span.textarea__name Ваш вопрос
+						textarea.textarea__input(placeholder="Опишите ваш вопрос" name="comment")
+					button.btn(type="submit") Отправить заявку
+	
